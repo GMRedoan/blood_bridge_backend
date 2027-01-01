@@ -24,6 +24,6 @@ export default {
   smtp_user: process.env.SMTP_USER!,
   openrouter_api_key: process.env.OPENROUTER_API_KEY!,
   openrouter_chat_model: process.env.OPENROUTER_CHAT_MODEL!,
-  openrouter_fallback_chat_model: process.env.OPENROUTER_FALLBACK_CHAT_MODELS!,
+  openrouter_fallback_chat_models: process.env.OPENROUTER_FALLBACK_CHAT_MODELS!,
   openrouter_embedding_model: process.env.OPENROUTER_EMBEDDING_MODEL!,
 };

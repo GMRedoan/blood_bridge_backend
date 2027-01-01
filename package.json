@@ -11,6 +11,7 @@
     "start": "node dist/server.js",
     "build": "tsup",
     "test": "echo \"Error: no test specified\" && exit 1",
+    "test:openrouter": "tsx src/scripts/testOpenRouter.ts",
     "stripe:webhook": "stripe listen --forward-to https://blood-donation-eight-ivory.vercel.app/api/v1/contribution/confirm"
   },
   "devDependencies": {
